@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'font'; 
+    src: url('fonts/font.ttf'); 
+}
+#container{
+	position:absolute;
+	width:1200px;
+	height:800px;
+	border:2px solid #000000;
+	perspective:600px;
+	overflow:hidden;
+}
+#world{
+	position:absolute;
+	width:inherit;
+	height:inherit;
+	transform-style:preserve-3d;
+}
+.square{
+	position:absolute;
+}
+.menu {
+	position: absolute;
+	width: inherit;
+	height: inherit;
+	background-color: #C0FFFF;
+	z-index: 100;
+	font-family:'font',sans-serif;
+}
+.button {
+	position: absolute;
+	width: 900px;
+	height: 250px;
+	background-color: #FFF;
+	cursor: pointer;
+	text-align: center;
+	font-size: 30px; 
+	font-family:'font',sans-serif;
+}
+.button:hover {
+	background-color: #DDD;
+}
+#button1 {
+	top: 100px;
+	left: 150px;
+}
+#button2 {
+	top: 450px;
+	left: 150px;
+}
+#button3 {
+	top: 450px;
+	left: 150px;
+}

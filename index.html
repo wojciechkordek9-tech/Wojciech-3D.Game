@@ -1,0 +1,46 @@
+<!DOCTYPE HTML>
+<HTML>
+<HEAD>
+	<TITLE>3D GAME</TITLE>
+	<link rel="stylesheet" href="style.css">
+	<meta charset="utf-8">
+</HEAD>
+<BODY>
+	<div id="container">
+		<div id="world"></div>
+		
+		
+		<div id="hud" style="display:none; position:absolute; top:20px; left:20px; z-index:50; font-family: Arial, sans-serif; font-size:30px; font-weight:bold; color:#FFD700; text-shadow: 2px 2px 4px #000;">
+			<div id="hud-coin">Coins: 0 / 3</div>
+			<div id="hud-key">Keys: 0 / 3</div>
+			<div id="hud-bottle">Bottles: 0 / 3</div>
+		</div>
+		
+		<div id="menu1" class="menu" style="display:block">
+			<div id="button1" class="button">
+				<p>Start Game</p>
+			</div>
+			<div id="button2" class="button">
+				<p>Instruction</p>
+			</div>
+		</div>
+		
+		<div id="menu2" class="menu" style="display:none">
+			<p>
+				<strong>Control</strong><br>
+				w - Go forward<br>
+				s - Go back<br>
+				a - Go left<br>
+				d - Go right<br>
+				space - Jump<br>
+				you can use English keyboard only
+			</p>
+			<div id="button3" class="button">
+				<p>Back</p>
+			</div>
+		</div>
+	</div>
+	<script src="script.js"></script>
+</BODY>
+</HTML>
+<script src="menu.js"></script>
